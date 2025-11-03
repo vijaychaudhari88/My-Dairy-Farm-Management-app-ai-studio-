@@ -1,0 +1,7 @@
+{
+  "name": "Dairy Sathi",
+  "description": "A comprehensive, offline-first dairy farm management web application designed to help farmers manage their herds efficiently.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
